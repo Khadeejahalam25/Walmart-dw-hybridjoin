@@ -92,13 +92,6 @@ pip install -r requirements.txt
 3. In SSMS, run `olap_queries.sql` to execute the 20 analytical queries against the populated
    warehouse.
 
-## What I'd improve next
-
-- Parameterize connection details via a config file instead of interactive prompts
-- Add proper logging instead of print statements
-- Add incremental/idempotent loading (currently assumes a clean run)
-- Add unit tests for the HYBRIDJOIN queue/hash table logic
-
 ## License
 
 MIT
